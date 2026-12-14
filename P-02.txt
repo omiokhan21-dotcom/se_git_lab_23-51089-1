@@ -1,0 +1,16 @@
+P-02: View my assigned route
+
+User Story
+As a Staff member, I want to view my assigned route so that I know where I have to go and can complete my duty on time.
+
+Acceptance Criteria
+1. The system should allow staff to log in and open the assigned route page.
+2. The system should display the route assigned to the logged-in staff member.
+3. The route details should include the route name, stops and schedule.
+4. The system should display a message if no route is assigned.
+
+## P-02: View my assigned route
+- Staff can view the route assigned to them.
+- Route name, stops and schedule are shown.
+- A message appears when no route is assigned.
+
