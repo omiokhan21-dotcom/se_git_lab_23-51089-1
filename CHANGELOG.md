@@ -22,3 +22,11 @@ Acceptance Criteria
 
 \- Updated project features for P-01.
 
+
+
+\## P-02 Update
+
+\- Added staff view assigned route user story documentation.
+
+\- Updated project features for P-02.
+
